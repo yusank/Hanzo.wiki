@@ -1,1 +1,1 @@
-Stay foolish always
+*Don`t proud yourself ever.*
